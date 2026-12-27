@@ -1,0 +1,12 @@
+{
+  "name": "mission-board",
+  "owner": { "name": "Mission board" },
+  "description": "A weekly learning board for children in Years 3 to 10, for Victorian families.",
+  "plugins": [
+    {
+      "name": "mission-board",
+      "source": "./plugins/mission-board",
+      "description": "Sets up a private weekly learning board for your children, with missions Claude writes from the Victorian Curriculum and the school's weekly sheet."
+    }
+  ]
+}
