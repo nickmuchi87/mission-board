@@ -12,7 +12,7 @@ The newest page is `${CLAUDE_PLUGIN_ROOT}/assets/index.html`. The children's pro
 ## Steps
 
 1. **Find their board.** List their own artifacts and look for "Kids mission board", or the one they link to. If there are several, ask which one. If there are none, offer the `setup` skill.
-2. **Compare versions.** Both pages have `<meta name="mission-board-version" content="...">` near the top. If the numbers match, tell them they already have the newest version and stop. If their page has no such line, it either came before version numbers or isn't a mission board: carry on only if it is clearly the mission board.
+2. **Compare versions.** Both pages have `<meta name="mission-board-version" content="...">` near the top. If the numbers match, their board is as new as the installed plugin: say so and stop. If they were told a newer version exists, explain that the plugin itself has to be refreshed first: update "mission-board" under Customize > Plugins, start a new session, then say "update my mission board" again. If their page has no such line, it either came before version numbers or isn't a mission board: carry on only if it is clearly the mission board.
 3. **Check for their own changes.** If their page has been customised, say that the update would replace those changes and ask before going on.
 4. **Read the new page file in full**, in parts if it is long, as publishing requires.
 5. **Send the new page to the same artifact** from the file on disk, exactly as it is, as `index.html`, giving the artifact's slug and its live version. If the tool only accepts files from the current folder, copy the page there first, unchanged. Leave the title, icon and sharing as they are.

@@ -6,6 +6,7 @@ A weekly learning board for children in Years 3 to 10 in Victoria, Australia. Ea
 - Add the school's weekly sheet and the missions change to match.
 - Stars, a weekly cup, prizes, writing feedback, and missed questions that come back later.
 - A PIN-protected grown-ups screen with results, questions and answers.
+- A weekly report for each child: days played, results by subject against the week before, what is going well, what needs practice and what to try together.
 
 ## You need
 
