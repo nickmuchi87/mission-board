@@ -18,6 +18,8 @@ A paid Claude plan and the Claude desktop app.
 1. In the Claude desktop app, open **Customize > Plugins**, then **Add > Add marketplace**. Enter `nickmuchi87/mission-board` and install **mission-board**.
 2. Start a new session in the **Code** tab and say: **set up my mission board**.
 
+If someone shares the school's weekly sheets with you in Google Drive, setup helps you connect them. You can also do it later: say **connect my school sheets**.
+
 To get improvements later, update the plugin, then say: **update my mission board**. The children's progress stays.
 
 ## Good to know

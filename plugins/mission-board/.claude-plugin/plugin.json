@@ -1,6 +1,6 @@
 {
   "name": "mission-board",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "Sets up a private weekly learning board for your children (Years 3 to 10), with missions Claude writes from the Victorian Curriculum and the school's weekly sheet.",
   "author": { "name": "Mission board" },
   "keywords": ["kids", "learning", "homework", "victoria", "curriculum"]
