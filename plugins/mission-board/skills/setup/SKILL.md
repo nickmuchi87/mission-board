@@ -18,10 +18,10 @@ The finished page is `${CLAUDE_PLUGIN_ROOT}/assets/index.html`. Create the perso
    - served path: `index.html`
    - title: `Kids mission board`
    - icon: `rocket`
-5. **Turn on saving and mission writing.** Declare exactly these capabilities on the new artifact, using the version returned by step 4:
-   `{"db": {}, "sample": {"images": true}}`
-   Without this step the board can't save or write missions, so never skip it. If the artifact tool takes capabilities when creating, pass them there instead.
-6. **Check it.** Read back the artifact's declaration and confirm that both `db` and `sample` are there and that it is private to its owner.
+5. **Turn on saving, mission writing and the Google Drive link.** Declare exactly these capabilities on the new artifact, using the version returned by step 4:
+   `{"db": {}, "sample": {"images": true}, "mcp": {"servers": [{"server": "Google Drive", "tools": ["search_files", "read_file_content"]}]}}`
+   Without this step the board can't save or write missions, so never skip it. Google Drive is only used if a grown-up turns it on in the board, and it only reads. The board works without it, so don't ask them to connect it. If the artifact tool takes capabilities when creating, pass them there instead.
+6. **Check it.** Read back the artifact's declaration and confirm that `db`, `sample` and `mcp` are all there and that it is private to its owner.
 
 If this app has no tool for creating artifacts, say so plainly and ask them to try again in the Claude desktop app, signed in to their own account. Don't offer another way to host the page.
 
@@ -34,7 +34,8 @@ The link, then only this:
 1. Open the link and bookmark it. Add each child and choose a PIN for the grown-ups screen. If Claude asks for permission on the page, choose Allow.
 2. Keep the page open while the first missions are written. It takes a few minutes.
 3. On each child's device, sign in to claude.ai with the same account and open the same link. Anyone using that device can also see your Claude chats.
-4. When the school's weekly sheet comes, add it under Grown-ups and the missions will match it.
+4. When the school's weekly sheet comes, add it under Grown-ups and the missions will match it. If the sheets are in Google Drive, press "Use Google Drive" there and the board finds them itself.
+5. If a child is moving between years, pick a second year level, the split and the order when you add them, or later under Grown-ups, Change.
 
 Add one last line: Claude checks its own answers but can still make mistakes, so look through the questions under Grown-ups for the first few weeks.
 
