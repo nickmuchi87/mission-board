@@ -35,7 +35,7 @@ The link, then only this:
 2. Keep the page open while the first missions are written. It takes a few minutes.
 3. On each child's device, sign in to claude.ai with the same account and open the same link. Anyone using that device can also see your Claude chats.
 4. When the school's weekly sheet comes, add it under Grown-ups and the missions will match it. If the sheets are in Google Drive, press "Use Google Drive" there and the board finds them itself.
-5. If a child is moving between years, pick a second year level, the split and the order when you add them, or later under Grown-ups, Change.
+5. If a child is moving between years, pick a second year level, the split (fixed, or shifting by itself over a term) and the order when you add them, or later under Grown-ups, Change.
 
 Add one last line: Claude checks its own answers but can still make mistakes, so look through the questions under Grown-ups for the first few weeks.
 

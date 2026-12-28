@@ -3,7 +3,7 @@
 A weekly learning board for children in Years 3 to 10 in Victoria, Australia. Each family gets its own private copy in its own Claude account.
 
 - Claude writes new missions every week in the subjects you choose, pitched at your child's level of the Victorian Curriculum F-10.
-- Moving up a year? Pick two year levels for a child and choose the split, such as 70% Year 5 and 30% Year 4. Mix them, or have the earlier year finished first each week.
+- Moving up a year? Pick two year levels for a child and choose the split, such as 70% Year 5 and 30% Year 4. Mix them, or have the earlier year finished first each week. The split can also shift by itself over a term, from mostly the earlier year to mostly the later one.
 - Add the school's weekly sheet and the missions change to match. If the sheets are saved in your Google Drive, the board can find them itself (off until you turn it on, and it only reads).
 - Stars, a weekly cup, prizes, writing feedback, and missed questions that come back later.
 - A PIN-protected grown-ups screen with results, questions and answers.
