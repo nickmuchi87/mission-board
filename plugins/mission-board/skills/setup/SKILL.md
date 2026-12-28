@@ -1,6 +1,6 @@
 ---
 name: setup
-description: Set up the kids' mission board, a private weekly learning board for children in Years 3 to 10. Use when someone asks to set up, create, start, install or get "the mission board", "my kids' mission board" or a weekly learning board for their children, asks for the link to their board, or wants to connect their school sheets or Google Drive to the board.
+description: Set up the kids' mission board, a private weekly learning board for children in Years 2 to 10. Use when someone asks to set up, create, start, install or get "the mission board", "my kids' mission board" or a weekly learning board for their children, asks for the link to their board, or wants to connect their school sheets or Google Drive to the board.
 ---
 
 # Set up the kids' mission board
